@@ -1,0 +1,11 @@
+# Do not commit restricted data or model artifacts
+*.nii
+*.nii.gz
+*.dcm
+*.pt
+*.pth
+*.ckpt
+*.npz
+.env
+__pycache__/
+.DS_Store

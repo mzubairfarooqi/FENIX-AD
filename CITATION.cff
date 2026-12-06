@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you refer to this research, please cite the associated manuscript."
+title: "FENIX-AD: Explainable Mid-Level MRI–FDG-PET Fusion with CNN-Transformer Ensemble Learning for Alzheimer’s Disease Spectrum Classification"
+type: software
+abstract: "Research documentation companion; implementation code is available upon reasonable request."
+authors:
+  - family-names: Zubair
+    given-names: Muhammad
+    orcid: "https://orcid.org/0000-0003-2694-9364"
+  - family-names: Hussain
+    given-names: Muzammil
+  - family-names: Iqbal
+    given-names: Saeed
+  - family-names: Mahmood
+    given-names: Tahir
+  - family-names: Bendechache
+    given-names: Malika
+preferred-citation:
+  type: unpublished
+  title: "FENIX-AD: Explainable Mid-Level MRI–FDG-PET Fusion with CNN-Transformer Ensemble Learning for Alzheimer’s Disease Spectrum Classification"
+  year: 2026
+  authors:
+    - family-names: Zubair
+      given-names: Muhammad
+    - family-names: Hussain
+      given-names: Muzammil
+    - family-names: Iqbal
+      given-names: Saeed
+    - family-names: Mahmood
+      given-names: Tahir
+    - family-names: Bendechache
+      given-names: Malika
