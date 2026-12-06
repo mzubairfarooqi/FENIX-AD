@@ -130,15 +130,6 @@ Please describe your affiliation, research purpose and requested implementation 
 
 ADNI and J-ADNI data are governed by their respective data-use agreements and must be obtained through authorized access channels. No participant-level data are redistributed here. The study is retrospective and research-oriented; it requires paired images and further external and prospective validation before clinical deployment. Attributions do not establish causal mechanisms or validated biomarkers.
 
-## Repository contents
-
-- [Methodology](docs/methodology.md) — preprocessing, architecture and training design
-- [Results](docs/results.md) — reported aggregate findings and statistical interpretation
-- [Research gap](docs/research_gap.md) — methodological positioning
-- [Explainability](docs/explainability.md) — regional attribution and limitations
-- [Aggregate results files](results/) — CSV summaries transcribed from the manuscript
-- [Figures](figures/) — manuscript diagrams and derived performance charts
-- [Citation information](CITATION.cff) — manuscript citation (publication details pending)
 
 ## Authors and acknowledgements
 
